@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanishq Vashishth, computer vision and machine learning</title>
+<meta name="description" content="Master’s student at TU Ilmenau working on computer vision, machine learning and data. Looking for a HiWi or working student job from February 2027.">
+<meta property="og:title" content="Tanishq Vashishth">
+<meta property="og:description" content="Master’s student at TU Ilmenau. I work on computer vision, machine learning and data.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hanken-grotesk-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.scan { display: none; }</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-in">
+    <a class="wordmark" href="#top">Tanishq Vashishth</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <div class="hero-text">
+      <h1>Computer vision, from data to working code</h1>
+      <p class="lead">Master’s student at TU Ilmenau, seeking HiWi or working student jobs.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:tanishq.vashishth09@gmail.com">Email me</a>
+        <a class="btn" href="#projects">See my projects</a>
+      </div>
+    </div>
+    <div class="scan">
+      <div class="stage"><div id="camera"></div></div>
+      <div class="scan-ui" id="camera-ui" hidden>
+        <label for="camera-x">Point the camera</label>
+        <input class="range" id="camera-x" type="range" min="0" max="4" step="1" value="2">
+        <output id="camera-read" for="camera-x" aria-live="off"></output>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="more" id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="more-in">
+      <div class="project-stage" id="project-stage" hidden></div>
+      <ul class="rows">
+        <li data-figure="twin"><h3>Colour and infrared detection</h3><p>One object detector for both kinds of image, in Docker.</p><p class="state">In progress</p></li>
+        <li data-figure="probe"><h3>Flaws in ultrasonic echoes</h3><p>A PyTorch network, tested on 768 simulated scans.</p><p class="state"><a href="#close-up">See it up close</a></p></li>
+        <li data-figure="pot"><h3>Healthy recipe platform</h3><p>TalTech team project, based on 8 student interviews.</p><p class="state">In progress</p></li>
+        <li data-figure="notebooks"><h3>Machine learning notebooks</h3><p>Smaller projects, with the code.</p><p class="state"><a href="#practice">Try three of them</a></p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="background" id="background">
+  <div class="container">
+    <div class="bg-in">
+      <div class="climb">
+        <h2>Background</h2>
+        <div class="climb-stage" id="stairs-stage" hidden><div class="fig" id="stairs"></div></div>
+      </div>
+      <ol class="cv" id="cv">
+        <li data-step="6"><span class="when">To <span class="num">2028</span></span><div><h3>TU Ilmenau</h3><p>Master’s, Computer and Systems Engineering</p></div></li>
+        <li data-step="5"><span class="when">To Jan <span class="num">2027</span></span><div><h3>TalTech, Tallinn</h3><p>Exchange semester</p></div></li>
+        <li data-step="4"><span class="when"><span class="num">2024</span> to <span class="num">2025</span></span><div><h3>Tata Consultancy Services</h3><p>Assistant System Engineer, backend</p></div></li>
+        <li data-step="3"><span class="when"><span class="num">2024</span></span><div><h3>Dr. Abdul Kalam Technical University</h3><p>B.Tech. Computer Science</p></div></li>
+        <li data-step="2"><span class="when"><span class="num">2022</span> to <span class="num">2023</span></span><div><h3>Anurag Enterprises</h3><p>Data engineering intern</p></div></li>
+        <li data-step="1"><span class="when"><span class="num">2021</span> to <span class="num">2022</span></span><div><h3>Sun Stone</h3><p>Web development intern</p></div></li>
+      </ol>
+    </div>
+    <div class="skills">
+      <h3>Where I used it</h3>
+      <div>
+        <div id="skills-ui" hidden>
+          <div class="chips">
+            <button type="button" data-used="2" aria-pressed="false">Python</button><template>Built data pipelines at Anurag Enterprises.</template>
+            <button type="button" data-used="6" aria-pressed="false">PyTorch</button><template>Trained a <a href="#close-up">flaw detection network</a>.</template>
+            <button type="button" data-used="2" aria-pressed="false">SQL</button><template>Made queries faster at Anurag Enterprises.</template>
+            <button type="button" data-used="6" aria-pressed="false">Docker</button><template>Packages the <a href="#projects">colour and infrared detector</a>.</template>
+            <button type="button" data-used="4" aria-pressed="false">Git</button><template>Worked in Agile teams at Tata Consultancy Services.</template>
+            <button type="button" data-used="1" aria-pressed="false">REST APIs</button><template>Connected web pages to backends at Sun Stone.</template>
+            <button type="button" data-used="1" aria-pressed="false">JavaScript</button><template>Built web interfaces at Sun Stone.</template>
+          </div>
+          <p class="skill-read" id="skill-read" aria-live="polite">Pick a skill to see where.</p>
+        </div>
+        <noscript><p>Python, PyTorch, SQL, Docker, Git, REST APIs, JavaScript</p></noscript>
+        <p class="also">Also C++, Java, scikit-learn, MLflow, FastAPI and Flask.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="people" id="people">
+  <div class="container">
+    <div class="people-in">
+      <div>
+        <h2>Working with people</h2>
+        <fieldset class="words" id="social" hidden>
+          <legend class="sr-only">Choose a skill</legend>
+          <label><input type="radio" name="social" value="0" checked><span>Active listening</span></label>
+          <label><input type="radio" name="social" value="1"><span>Empathy</span></label>
+          <label><input type="radio" name="social" value="2"><span>Collaboration</span></label>
+          <label><input type="radio" name="social" value="3"><span>Team problem-solving</span></label>
+          <label><input type="radio" name="social" value="4"><span>Clear communication</span></label>
+          <label><input type="radio" name="social" value="5"><span>Cross-functional work</span></label>
+          <label><input type="radio" name="social" value="6"><span>Adaptability</span></label>
+          <label><input type="radio" name="social" value="7"><span>Volunteering</span></label>
+        </fieldset>
+      </div>
+      <div class="crowd">
+        <div class="crowd-stage" id="crowd-stage" hidden><div class="fig" id="crowd"></div></div>
+        <div class="stories" id="stories" aria-live="polite">
+          <p>I interviewed students and learned that they didn’t know what to do with healthy ingredients.</p>
+          <p>My TalTech team turned what those students found hard into a recipe platform, shaped by their feedback.</p>
+          <p>I worked in Agile teams at Tata Consultancy Services.</p>
+          <p>In a school robotics club, we programmed a robot to turn when something was in its way.</p>
+          <p>I explain technical work so anyone can try it, like <a href="#close-up">this network you can turn and test</a>.</p>
+          <p>I built web pages at Sun Stone and worked with the backend teams to connect them.</p>
+          <p>I studied in India, came to Germany for my Master’s and joined TalTech in Estonia for a semester.</p>
+          <p>I spent two years helping with conservation projects in India.</p>
+        </div>
+      </div>
+    </div>
+    <div class="speak">
+      <fieldset class="switch" id="lang">
+        <legend>I speak three languages</legend>
+        <div class="track">
+          <i class="thumb" aria-hidden="true"></i>
+          <label><input type="radio" name="lang" value="0" checked><span>English <small>C1</small></span></label>
+          <label><input type="radio" name="lang" value="1"><span>German <small>B1</small></span></label>
+          <label><input type="radio" name="lang" value="2"><span>Hindi <small>native</small></span></label>
+        </div>
+      </fieldset>
+      <div class="said" id="said" aria-live="polite">
+        <p lang="en">I look forward to working with you.</p>
+        <p lang="de">Ich freue mich auf die Zusammenarbeit mit Ihnen.</p>
+        <p lang="hi">मुझे आपके साथ काम करके खुशी होगी।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="close-up">
+  <div class="container">
+    <div class="head-split">
+      <h2>One project up close</h2>
+      <p class="lead">LISTA, a 15-layer network I trained in PyTorch, maps flaws from ultrasonic echoes. A crack stands up as a ridge.</p>
+    </div>
+    <div class="case-body">
+      <figure class="relief">
+        <canvas id="relief" hidden role="img" aria-label="3D view of one scan. Height is the network’s signal; flaws rise above low noise."></canvas>
+        <noscript><img src="img/scan-714-after.png" width="600" height="700" alt="Network output for one scan: the diagonal crack is marked, with 10 false pixels."></noscript>
+        <figcaption>Real output on simulated scans. Pink is a flaw, white is a false alarm. Drag to turn.</figcaption>
+      </figure>
+      <div class="panel">
+        <div id="relief-ui" hidden>
+          <fieldset class="picks">
+            <legend>Cracks</legend>
+            <div>
+              <label><input type="radio" name="scan" value="crack" checked><span>LISTA</span></label>
+              <label><input type="radio" name="scan" value="weak"><span>Weak crack</span></label>
+              <label><input type="radio" name="scan" value="ista"><span>With ISTA</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="picks">
+            <legend>Point flaws</legend>
+            <div>
+              <label><input type="radio" name="scan" value="plista"><span>LISTA</span></label>
+              <label><input type="radio" name="scan" value="palista"><span>ALISTA</span></label>
+            </div>
+          </fieldset>
+          <p class="state" id="scan-state" aria-live="polite">Crack found, 10 false pixels</p>
+          <div class="cut-head"><label for="cutoff">Move the cutoff</label><button type="button" id="cutoff-reset" disabled>Back to mine</button></div>
+          <input class="range" id="cutoff" type="range" min="0" max="100" value="50">
+        </div>
+        <dl class="totals">
+          <div><dt id="of-missed">of 576 cracks missed</dt><dd class="num" id="all-missed">18</dd></div>
+          <div><dt id="of-false">false pixels on all 768 scans</dt><dd class="num" id="all-false">159</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="note">Classical ISTA finds every crack, but needs the exact physics. ALISTA uses that physics too, trains only 15 numbers and beat LISTA on point flaws, F1 0.89 to 0.77. I haven’t tested it on cracks.</p>
+  </div>
+</section>
+
+<section class="practice" id="practice">
+  <div class="container">
+    <div class="head-split">
+      <h2>Practice projects</h2>
+      <p class="lead">What my models really predicted on three well-known datasets.</p>
+    </div>
+    <fieldset class="picks practice-tabs" data-js hidden>
+      <legend class="sr-only">Choose a project</legend>
+      <div><label><input type="radio" name="practice" value="wine" checked><span>Wine</span></label><label><input type="radio" name="practice" value="cancer"><span>Breast cancer</span></label><label><input type="radio" name="practice" value="house"><span>House prices</span></label></div>
+    </fieldset>
+    <div class="practice-body">
+      <canvas id="practice-view" hidden role="img"></canvas>
+      <div>
+        <div data-practice="wine">
+          <h3>Sorting wines</h3>
+          <p>Each dot is a wine, 13 measurements reduced to two. Point at the map to test it.</p>
+          <fieldset class="picks" data-js hidden><legend>Method</legend><div><label><input type="radio" name="wine" value="lda" checked><span>LDA</span></label><label><input type="radio" name="wine" value="pca"><span>PCA</span></label><label><input type="radio" name="wine" value="kpca"><span>Kernel PCA</span></label></div></fieldset>
+          <p class="state" id="wine-state">35 or 36 of 36 test wines right</p>
+          <a id="wine-link" href="https://github.com/tanishqvashishth/Machine_Learning/blob/main/Dimensionality%20Reduction%20in%20ML/Wine%20dataset%20analysis%20using%20LDA/linear_discriminant_analysis.ipynb" data-base="https://github.com/tanishqvashishth/Machine_Learning/blob/main/Dimensionality%20Reduction%20in%20ML/*" data-lda="Wine%20dataset%20analysis%20using%20LDA/linear_discriminant_analysis.ipynb" data-pca="Wine%20dataset%20analysis%20using%20PCA/principal_component_analysis.ipynb" data-kpca="Wine%20dataset%20reduction%20using%20Kernel%20PCA/kernel_pca.ipynb">Open the LDA notebook</a>
+        </div>
+        <div data-practice="cancer">
+          <h3>Finding breast cancer</h3>
+          <p>An SVM scored 114 test samples. Drag the line: catching every cancer costs false alarms.</p>
+          <div data-js hidden>
+            <div class="cut-head"><label for="cancer-cut">Move the line</label><button type="button" id="cancer-reset" disabled>Back to mine</button></div>
+            <input class="range" id="cancer-cut" type="range" min="0" max="100" value="50">
+          </div>
+          <dl class="totals">
+            <div><dt>of 47 cancers missed</dt><dd class="num" id="cancer-missed">2</dd></div>
+            <div><dt>of 67 benign samples flagged</dt><dd class="num" id="cancer-alarms">0</dd></div>
+          </dl>
+          <a href="https://github.com/tanishqvashishth/Machine_Learning/blob/main/Breast_Cancer_Detection/Breast_Cancer_Detection.ipynb">Open the notebook</a>
+        </div>
+        <div data-practice="house">
+          <h3>Guessing house prices</h3>
+          <p>A random forest, tuned and tracked with MLflow, on 1990 prices in California. Half its guesses were within about $20,000.</p>
+          <fieldset class="picks" data-js hidden><legend>Show</legend><div><label><input type="radio" name="house" value="2" checked><span>Real</span></label><label><input type="radio" name="house" value="3"><span>Predicted</span></label><label><input type="radio" name="house" value="4"><span>Off by</span></label></div></fieldset>
+          <div class="chips cities" data-js hidden role="group" aria-label="Find a city"><button type="button" data-city="la" aria-pressed="false">Los Angeles</button><button type="button" data-city="sf" aria-pressed="false">San Francisco</button><button type="button" data-city="sd" aria-pressed="false">San Diego</button><button type="button" data-city="sac" aria-pressed="false">Sacramento</button></div>
+          <p class="state" id="house-state">Real and predicted prices</p>
+          <a href="https://github.com/tanishqvashishth/Machine_Learning/blob/main/MLFLOW/House_price_prediction_with_MLFLOW/housepricepredict.ipynb">Open the notebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-in">
+    <h2>Available from February 2027</h2>
+    <div>
+      <p class="lead">I can help with data preparation, model training, evaluation and backend code. I’m happy to send my CV.</p>
+      <a class="mail" href="mailto:tanishq.vashishth09@gmail.com">tanishq.vashishth09@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container foot-in">
+    <p class="foot-name">Tanishq Vashishth</p>
+    <ul>
+      <li>Ilmenau, Germany</li>
+      <li><a href="https://github.com/tanishqvashishth">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/vashishthtanishq">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/hairline-kernel.js"></script>
+<script src="js/mount.js"></script>
+<script src="js/scans.js"></script>
+<script src="js/relief.js"></script>
+<script src="js/practice-data.js"></script>
+<script src="js/practice.js"></script>
+<script type="module" src="js/probe.js"></script>
+<script type="module" src="js/twin.js"></script>
+<script type="module" src="js/camera.js"></script>
+<script type="module" src="js/pot.js"></script>
+<script type="module" src="js/notebooks.js"></script>
+<script type="module" src="js/stairs.js"></script>
+<script type="module" src="js/people.js"></script>
+</body>
+</html>
